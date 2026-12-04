@@ -1,0 +1,149 @@
+{
+    "personal_info": {
+        "name": "Anuj Patel",
+        "headline": "Computer Science and Engineering undergraduate",
+        "bio": "Anuj Patel is a Computer Science and Engineering undergraduate pursuing B.Tech at Indore Institute of Science and Technology (IIST), Indore, with an expected graduation year of 2027. He has a foundation in programming languages including C, C++, Python, JavaScript and SQL. He has knowledge of Data Structures and Algorithms, Object-Oriented Programming, Database Management Systems and Computer Networks. He has hands-on experience developing full-stack web applications using React.js, Node.js, Express.js and relational and NoSQL databases. He has also worked with Python, FastAPI, Pydantic and Google's Gemini API while developing AI-powered software applications. He has solved more than 400 programming and Data Structures and Algorithms problems across coding platforms. His areas of interest include software engineering, backend development, full-stack development and AI engineering.",
+        "location": "Indore, Madhya Pradesh, India",
+        "github": "https://github.com/anujbijoria2020",
+        "linkedin": "https://linkedin.com/in/anuj-patel-4774ab27a",
+        "portfolio": null
+    },
+    "education": [
+        {
+            "degree": "Bachelor of Technology",
+            "branch": "Computer Science and Engineering",
+            "college": "Indore Institute of Science and Technology (IIST), Indore",
+            "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV)",
+            "graduation_year": 2027,
+            "cgpa": 7.2
+        },
+        {
+            "degree":"Higher Secondary Education class 12th",
+            "branch":"Science (PCM)",
+            "college":"gurudev public school bina ,distt-sagar , M.P.",
+            "university":"Madhya Pradesh Board of Secondary Education",
+            "graduation_year": 2023,
+            "percentage": 86.8
+        },{
+            "degree":"Secondary Education class 10th",
+            "branch":"General(All subjects)",
+            "college":"gurudev public school bina,distt-sagar,M.P.",
+            "university":"Madhya pradesh Board of Secondary Education",
+            "graduation_year":2021,
+            "percentage":75
+        }
+    ],
+    "projects": [
+        {
+            "name": "SchemaForge – Database Schema Designer",
+            "description": "SchemaForge is a web-based database schema designer with an interactive interface for designing and managing database structures.",
+            "technologies": [
+                "React.js",
+                "Node.js",
+                "Express.js",
+                "PostgreSQL"
+            ],
+            "features": [
+                "Built an interactive database schema design interface.",
+                "Developed REST APIs for managing schemas, tables and relationships.",
+                "Implemented authentication and role-based access control.",
+                "Added schema versioning functionality.",
+                "Implemented SQL and DBML export functionality.",
+                "Worked with PostgreSQL for database operations."
+            ],
+            "github_url": null,
+            "live_url": null
+        },
+        {
+            "name": "RepoMind – GitHub Repository Assistant",
+            "description": "RepoMind is a web application designed to analyze GitHub repositories and project information.",
+            "technologies": [
+                "React.js",
+                "Node.js",
+                "PostgreSQL",
+                "GitHub API"
+            ],
+            "features": [
+                "Built an application for analyzing GitHub repositories.",
+                "Integrated GitHub APIs to retrieve repository and commit data.",
+                "Developed backend APIs and database operations.",
+                "Implemented authentication and protected application features.",
+                "Used Git and GitHub for version control."
+            ],
+            "github_url": null,
+            "live_url": null
+        },
+        {
+            "name": "Arcflow – Software Documentation Generator",
+            "description": "Arcflow is an AI-powered software documentation generator that converts natural language requirements into structured technical documentation.",
+            "technologies": [
+                "React.js",
+                "Python",
+                "FastAPI",
+                "Gemini API",
+                "Mermaid.js"
+            ],
+            "features": [
+                "Generates Software Requirements Specification (SRS) documents.",
+                "Generates SQL queries from natural language requirements.",
+                "Generates sequence diagrams, ER diagrams and flowcharts.",
+                "Developed Python REST APIs using FastAPI.",
+                "Implemented Pydantic validation.",
+                "Developed services for prompt building and LLM response parsing.",
+                "Integrated Google Gemini API for structured software documentation generation.",
+                "Built a React interface with separate views for SRS, SQL and Mermaid diagrams."
+            ],
+            "github_url": null,
+            "live_url": null
+        }
+    ],
+    "experience": [],
+    "skills": {
+        "programming_languages": [
+            "C",
+            "C++",
+            "Python",
+            "JavaScript",
+            "SQL"
+        ],
+        "frontend": [
+            "HTML",
+            "CSS",
+            "React.js",
+            "TypeScript"
+        ],
+        "backend": [
+            "Node.js",
+            "Express.js",
+            "FastAPI",
+            "Prisma",
+            "Redis",
+            "Docker"
+        ],
+        "databases": [
+            "PostgreSQL",
+            "MySQL",
+            "MongoDB"
+        ],
+        "tools": [
+            "Git",
+            "GitHub",
+            "Postman",
+            "Docker"
+        ]
+    },
+    "achievements": [
+        {
+            "title": "Solved 400+ Data Structures and Algorithms and programming problems across coding platforms",
+            "description": null
+        },
+        {
+            "title": "Built multiple full-stack web applications",
+            "description": null
+        },
+        {
+            "title": "Gained practical experience in REST API development, database management, authentication and AI integrations",
+            "description": null
+        }
+    ]
+}
